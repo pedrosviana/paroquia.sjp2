@@ -56,6 +56,18 @@ a{
 
 /*CONTEÚDO PRINCIPAL SITE*/
 
+.wrapper{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas de tamanho igual */
+    gap: 40px; /* Espaçamento entre os elementos */
+    padding: 20px;
+}
+
+.wrapper section{
+    height: 220px;
+}
+
+
 section{
     text-align: center;
     border: 1px solid black;

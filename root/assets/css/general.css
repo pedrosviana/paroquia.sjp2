@@ -7,17 +7,10 @@
 }
 
 /*CONTEÚDO PRINCIAL*/
-main{
-    width: 85%;
-    margin: 0 auto;
-}
 
-main section{
-    display: flex;
-    justify-content: center;
-    align-items: center; 
-    height: 500px; 
-    text-align: center; 
+main{
+    margin: 0 auto;
+    width: 70vw;
 }
 
 
