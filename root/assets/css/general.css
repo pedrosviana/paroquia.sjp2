@@ -1,9 +1,12 @@
+/*TOPO*/
 *{
     margin: 0;
     padding: 0;
-    font-size: large;
+    font-size: large; 
+    scroll-behavior: smooth;
 }
 
+/*CONTEÚDO PRINCIAL*/
 main{
     width: 85%;
     margin: 0 auto;
@@ -13,10 +16,12 @@ main section{
     display: flex;
     justify-content: center;
     align-items: center; 
-    height: 200px; 
+    height: 500px; 
     text-align: center; 
 }
 
+
+/*RODAPÉ*/
 footer{
     display: flex;
     flex-direction: column; 
@@ -26,3 +31,4 @@ footer{
     background-color: #57221e;
     color: #fff;
 }
+/*RODAPÉ*/

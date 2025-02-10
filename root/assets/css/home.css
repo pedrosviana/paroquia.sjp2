@@ -1,3 +1,4 @@
+/*SEÇÃO LOGO PARÓQUIA*/
 header{
     text-align: center;
     
@@ -6,7 +7,11 @@ header{
 #header-brasao{
     background-color:#57221e;
 }
+/*SEÇÃO LOGO PARÓQUIA*/
 
+
+
+/*NAVEGAÇÃO PÁGINA*/
 .menu{
     border-top: 2px solid #cc9b4d;
     border-bottom: 2px solid #cc9b4d;
@@ -45,14 +50,23 @@ a{
     text-decoration: none;
     color: #fff;
 }
+/*NAVEGAÇÃO PÁGINA*/
+
+
+
+/*CONTEÚDO PRINCIPAL SITE*/
 
 section{
     text-align: center;
-    height: 350px;
+    border: 1px solid black;
     color: #000;
     background-color:antiquewhite;
 }
+/*CONTEÚDO PRINCIPAL SITE*/
 
+
+
+/*ROPAPÉ-CONTATO PÁGINA*/
 footer .footer-brasao{
     margin-bottom: 25px;
 }
@@ -77,3 +91,4 @@ footer .footer-contato .redes{
     margin-top: 25px;
     
 }
+/*ROPAPÉ-CONTATO PÁGINA*/
