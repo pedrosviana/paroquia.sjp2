@@ -7,6 +7,18 @@ header{
 #header-brasao{
     background-color:#57221e;
 }
+
+#header-brasao #box-frase{
+    padding: 1rem 0;
+}
+
+#header-brasao .frase{
+    /*font: inherit;*/
+    font-family:serif;
+    font-size: xx-large;
+    color: #fff;
+    letter-spacing: normal;
+}
 /*SEÇÃO LOGO PARÓQUIA*/
 
 
