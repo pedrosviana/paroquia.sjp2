@@ -55,7 +55,8 @@ nav img{
 .menu ul li:hover{
     background-color: #400c08;
     color: #fff;
-    transition: 0.4s;
+    transition: 0.8s;
+    border-radius: 10%;
 }
 
 a{
